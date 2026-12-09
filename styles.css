@@ -97,7 +97,7 @@ time { font-variant-numeric: tabular-nums; }
 .pub-media { flex: 0 0 var(--media-w); width: var(--media-w); align-self: flex-start; }
 /* text column: title, authors, venue and links grouped and centred against the media, leaving space above and below */
 .pub-body { flex: 1; min-width: 0; display: flex; flex-direction: column; justify-content: center; padding: 6px 0; }
-.pub-title { font-family: var(--font-body); font-size: 16.2px; font-weight: 500; line-height: 1.5; letter-spacing: 0; text-wrap: balance; }
+.pub-title { font-family: var(--font-body); font-size: 16.2px; font-weight: 500; line-height: 1.5; letter-spacing: 0; }
 .pub-title a { color: inherit; }
 .pub-title a:hover { color: var(--accent); text-decoration: none; }
 /* full author list: first authors (*) bold, own name also underlined, † corresponding author */
