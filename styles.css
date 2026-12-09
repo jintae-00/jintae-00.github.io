@@ -99,12 +99,10 @@ time { font-variant-numeric: tabular-nums; }
 .pub-title { font-family: var(--font-body); font-size: 16.2px; font-weight: 500; line-height: 1.5; letter-spacing: 0; }
 .pub-title a { color: inherit; }
 .pub-title a:hover { color: var(--accent); text-decoration: none; }
-/* full author list: own name bold, * first author, † corresponding author */
+/* full author list: own name (first author) bold and underlined, * first author, † corresponding author */
 .pub-authors { margin-top: 6px; font-size: 14.4px; line-height: 1.6; color: #555; }
-.pub-authors .me { color: var(--ink); font-weight: 600; }
+.pub-authors .me { color: var(--ink); font-weight: 600; text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 3px; }
 .pub-authors sup { font-size: .7em; line-height: 0; margin-left: 1px; }
-/* role line for the ongoing project */
-.pub-role { margin-top: 8px; font-size: 14.8px; color: var(--ink); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: #b8b8b8; }
 .anon { color: var(--ink-3); font-size: .92em; }
 .pub-venue { margin-top: 2px; font-size: 14.8px; color: var(--ink); }
 .pub-venue strong { font-weight: 500; color: #b5527a; background: #fdf0f5; padding: 1px 6px; border-radius: 3px; font-size: 11.7px; vertical-align: 1px; }

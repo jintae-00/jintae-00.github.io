@@ -182,42 +182,6 @@
   </article>
 </section>
 
-<!-- ============================== ONGOING ============================== -->
-<section class="section" id="ongoing">
-  <h2 class="h2">Ongoing Research</h2>
-  <article class="pub pub-stack" id="pub-sparsity">
-    <div class="pub-media">
-      <div class="carousel" data-carousel aria-label="Training distribution growth, Round 4 rollouts and a long-horizon kitchen rollout">
-        <div class="track">
-          <figure class="slide slide-vid" data-full="assets/video/sparsity_preview.mp4" data-kind="video" data-caption="Left: how the training distribution fills up for five subtask families, at 2× speed. Grey cells are the base demonstrations; blue, green, orange and magenta are recovery data added in Rounds 1 to 4, sliced by wrist-yaw bin. Right: the Round 4 model running two long-horizon tasks at real time, one with 13 subtasks completed end to end and one with 5 of 6 completed.">
-            <video muted loop playsinline autoplay preload="metadata" poster="assets/video/sparsity_preview_poster.jpg" data-autoplay>
-              <source src="assets/video/sparsity_preview.mp4" type="video/mp4">
-            </video>
-          </figure>
-          <figure class="slide slide-vid" data-full="assets/video/nori_handover_pipL.mp4" data-kind="video" data-caption="Isaac Sim Real2Sim kitchen, 4× speed, 17 of 17 subtasks. The GR00T policy puts the banana and both mugs on the tray; at 45 s the episode continues without a cut from the exact simulator state, and the dataset expert grasps, lifts, carries and puts down the tray. Large view: third-person camera; inset: the robot's head camera (top left).">
-            <video muted loop playsinline autoplay preload="metadata" poster="assets/video/nori_handover_pipL_poster.jpg" data-autoplay>
-              <source src="assets/video/nori_handover_pipL_thumb.mp4" type="video/mp4">
-            </video>
-          </figure>
-          <figure class="slide slide-vid" data-full="assets/video/nori_handover_pipR.mp4" data-kind="video" data-caption="Isaac Sim Real2Sim kitchen, 4× speed, 17 of 17 subtasks. The GR00T policy puts the banana and both mugs on the tray; at 45 s the episode continues without a cut from the exact simulator state, and the dataset expert grasps, lifts, carries and puts down the tray. Large view: third-person camera; inset: the robot's head camera (top right).">
-            <video muted loop playsinline autoplay preload="metadata" poster="assets/video/nori_handover_pipR_poster.jpg" data-autoplay>
-              <source src="assets/video/nori_handover_pipR_thumb.mp4" type="video/mp4">
-            </video>
-          </figure>
-        </div>
-        <button class="cnav prev" type="button" aria-label="Previous"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
-        <button class="cnav next" type="button" aria-label="Next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
-        <div class="dots" aria-hidden="true"></div>
-      </div>
-    </div>
-    <div class="pub-body">
-      <h3 class="pub-title">Tackling Long-Horizon Robot Action Sparsity</h3>
-      <p class="pub-role">First author</p>
-      <p class="pub-keys">Long-horizon VLA policies fail where training data covers robot and object poses too sparsely. A modular loop finds these bottlenecks, synthesises recovery trajectories there, and keeps patching the sparsity so long-horizon rollouts stay robust. Planned to extend to real whole-body robot experiments.</p>
-    </div>
-  </article>
-</section>
-
 <!-- ============================== EXPERIENCE ============================== -->
 <section class="section" id="experience">
   <h2 class="h2">Experience</h2>
