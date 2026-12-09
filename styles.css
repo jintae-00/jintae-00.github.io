@@ -250,3 +250,4 @@ time { font-variant-numeric: tabular-nums; }
 .keywords li:nth-child(2) { color: #7654a3; }
 .keywords li:nth-child(3) { color: #276f96; }
 .keywords li:nth-child(4) { color: #a67900; }
+span.plink { cursor: default; }
