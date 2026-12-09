@@ -120,7 +120,6 @@ time { font-variant-numeric: tabular-nums; }
 .pub-links { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 21px; }
 .plink { display: inline-flex; align-items: center; gap: 4px; padding: 3px 9px; border-radius: 4px; border: 1px solid var(--line); background: var(--card); color: var(--ink); font-size: 12.5px; font-weight: 500; line-height: 1.4; transition: border-color .15s, color .15s, background .15s; }
 .plink:hover { text-decoration: none; border-color: var(--accent); color: var(--accent-ink); }
-.plink.t-paper, .plink.t-code { min-width: 114px; justify-content: space-evenly; }
 .plink.muted { color: var(--ink-3); border-style: dashed; cursor: default; }
 .stat { display: inline-flex; align-items: center; gap: 2px; margin-left: 3px; padding-left: 6px; border-left: 1px solid var(--line); font-size: 11.5px; font-weight: 400; color: var(--ink); font-variant-numeric: tabular-nums; }
 .plink:hover .stat { color: inherit; }
