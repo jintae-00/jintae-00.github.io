@@ -190,7 +190,7 @@ time { font-variant-numeric: tabular-nums; }
 .ongoing li { position: relative; padding: 7px 0 7px 14px; }
 .ongoing li::before { content: ""; position: absolute; left: 0; top: 1.05em; width: 5px; height: 5px; border-radius: 50%; background: var(--accent); }
 .og-title { font-size: 15px; font-weight: 500; color: var(--ink); line-height: 1.5; }
-.og-desc i { margin-right: .2em; }
+.og-desc i { margin-right: .4em; }
 .og-desc { margin-top: 2px; font-size: 14.4px; line-height: 1.65; color: #555; }
 
 /* ---------- awards ---------- */
