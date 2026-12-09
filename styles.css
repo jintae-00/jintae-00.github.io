@@ -181,8 +181,8 @@ time { font-variant-numeric: tabular-nums; }
 .logo-sm { justify-content: center; }
 .logo-sm img { height: 52px; object-position: center; }
 .row-title { font-size: 15px; font-weight: 500; color: var(--ink); line-height: 1.5; }
-.row-sub { display: block; margin-top: 3px; font-size: 14.4px; font-weight: 400; color: #666; }
-.row-desc { font-size: 13.5px; color: var(--ink); margin-top: 4px; }
+.row-sub { display: block; margin-top: 6px; font-size: 14.4px; font-weight: 400; color: #666; }
+.row-desc { font-size: 13.5px; color: var(--ink); margin-top: 7px; }
 .rows time { font-size: 13px; color: var(--ink); white-space: nowrap; padding-top: .1em; }
 
 /* ---------- ongoing research (text only) ---------- */
