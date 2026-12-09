@@ -178,6 +178,12 @@ time { font-variant-numeric: tabular-nums; }
 .row-desc { font-size: 13.5px; color: var(--ink); margin-top: 1px; }
 .rows time { font-size: 13px; color: var(--ink-3); white-space: nowrap; padding-top: .1em; }
 
+/* ---------- ongoing research (text only) ---------- */
+.ongoing li { position: relative; padding: 7px 0 7px 14px; }
+.ongoing li::before { content: ""; position: absolute; left: 0; top: 1.05em; width: 5px; height: 5px; border-radius: 50%; background: var(--accent); }
+.og-title { font-size: 15px; font-weight: 500; color: var(--ink); line-height: 1.5; }
+.og-desc { margin-top: 2px; font-size: 14.4px; line-height: 1.65; color: #555; }
+
 /* ---------- awards ---------- */
 .awards li { font-size: 14.8px; color: #666; padding: 4px 0 4px 14px; position: relative; }
 .awards li::before { content: ""; position: absolute; left: 0; top: .8em; width: 5px; height: 5px; border-radius: 50%; background: var(--accent); }
