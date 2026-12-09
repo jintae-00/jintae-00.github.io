@@ -97,6 +97,8 @@ time { font-variant-numeric: tabular-nums; }
 .pub { display: flex; gap: 24px; align-items: stretch; padding: 25px 0; border-bottom: 1px solid var(--line-2); }
 .pub:last-child { border-bottom: none; }
 .pub:first-of-type { padding-top: 9.5px; }
+/* the "Quantify, then Densify" link in Ongoing Research lands with the Publications heading in view */
+#pub-ssd { scroll-margin-top: 130px; }
 .pub-text { padding: 6px 0 10px; }
 .pub-media { flex: 0 0 var(--media-w); width: var(--media-w); align-self: flex-start; }
 /* text column: title, authors, venue and links grouped and centred against the media, leaving space above and below */
