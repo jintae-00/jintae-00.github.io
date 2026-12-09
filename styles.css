@@ -61,11 +61,12 @@ time { font-variant-numeric: tabular-nums; }
 .name-kaist { color: #004C98; }
 .name-ko { font-family: var(--font-body); font-size: .45em; font-weight: 400; color: var(--ink-3); margin-left: 6px; vertical-align: .3em; letter-spacing: 0; }
 .affil { margin-top: 6px; font-size: .9rem; color: var(--ink-2); }
-.hero-links { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 8px; font-size: 14.8px; }
+.hero-links { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 17px; font-size: 14.8px; }
 .hero-links a { display: inline-flex; align-items: center; gap: 5px; color: var(--ink); }
 .hero-links a:hover { color: var(--accent); text-decoration: none; }
-.email { margin-top: 6px; font-size: 14.8px; color: var(--ink-3); }
-.bio { margin-top: 14px; font-size: 15.8px; line-height: 1.8; color: var(--ink); }
+.email { margin-top: 11px; font-size: 14.8px; color: var(--ink-3); }
+.bio { margin-top: 31px; font-size: 15.8px; line-height: 1.8; color: var(--ink); }
+.bio.bio-next { margin-top: 12px; }
 .bio strong { color: var(--ink); font-weight: 600; }
 .bio .ul { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1.5px; text-decoration-color: #2155A4; }
 .bio a.plain { color: inherit; text-decoration: underline; text-underline-offset: 2px; text-decoration-color: var(--line); }
