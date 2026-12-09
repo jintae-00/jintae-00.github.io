@@ -134,8 +134,7 @@ time { font-variant-numeric: tabular-nums; }
 .slide-vid { background: var(--media-bg); }
 .slide-vid video { object-fit: cover; }
 #pub-nav .slide { aspect-ratio: 1876 / 934; }
-#pub-overlay .slide { aspect-ratio: 1920 / 750; }
-#pub-overlay .pub-media { align-self: center; }
+#pub-overlay .slide { aspect-ratio: 2 / 1; }
 /* the sparsity preview carries two panels, so it takes the whole column width */
 .pub-stack { flex-direction: column-reverse; gap: 16px; }
 .pub-stack .pub-media { flex: none; width: 100%; }
